@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "id": "sign_offhand_switcher",
+  "version": "${version}",
+  "name": "Sign Offhand Switcher",
+  "description": "Swap main hand and offhand while editing a sign by pressing L.",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "pl.example.signoffhandswitcher.SignOffhandSwitcherClient"
+    ]
+  },
+  "mixins": [
+    "sign_offhand_switcher.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.4",
+    "java": ">=21"
+  }
+}
