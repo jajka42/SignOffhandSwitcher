@@ -1,3 +1,4 @@
+
 plugins {
     id 'fabric-loom' version '1.9-SNAPSHOT'
 }
@@ -7,6 +8,10 @@ group = project.maven_group
 
 base {
     archivesName = project.archives_base_name
+}
+
+repositories {
+    mavenCentral()
 }
 
 dependencies {
